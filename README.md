@@ -1,6 +1,6 @@
-# Aminul Islam Bhuiyan
+# Md Aminul Islam Bhuiyan Amin
 
-**Applied AI Engineer — Dhaka, Bangladesh**
+**Applied AI/ML Engineer — Dhaka, Bangladesh**
 
 I build AI systems that survive contact with users: retrieval agents, computer-vision pipelines, and the FastAPI and React systems around them.
 
