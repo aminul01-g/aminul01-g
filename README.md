@@ -9,7 +9,7 @@ every project and technology listed here is backed by a public repository.
 
 I build practical systems with machine learning: retrieval-augmented LLM applications, computer-vision pipelines, and classical ML models. I care about the unglamorous parts too — clean data pipelines, honest evaluation, documentation, and code that someone else can run.
 
-[Portfolio](https://aminul01-g.github.io/) · [LinkedIn](https://www.linkedin.com/in/aminulai/) · [Hugging Face](https://huggingface.co/aminul01-hg) · [Email](mailto:aminulamin0001@gmail.com)
+[Portfolio](https://aminul01-g.github.io/) · [LinkedIn](https://www.linkedin.com/in/aminulai/) · [Hugging Face](https://huggingface.co/aminul01-hg) · [Live demos](#live-demos) · [Email](mailto:aminulamin0001@gmail.com)
 
 ## What I work with
 
@@ -30,6 +30,11 @@ I build practical systems with machine learning: retrieval-augmented LLM applica
 | [people-flow-tracker-yolov8](https://github.com/aminul01-g/people-flow-tracker-yolov8) | Counting entries/exits and understanding movement from video is manual. | YOLOv8 + ByteTrack detection/tracking, line-crossing counts, and real-time motion heatmaps. |
 | [liver-cirrhosis-ml-classification](https://github.com/aminul01-g/liver-cirrhosis-ml-classification) | Comparing ML models on a small medical dataset invites optimistic, leaky results. | 13-model comparison with leak-free pipelines, repeated cross-validation, and a leakage sensitivity analysis. |
 | [my-learning-hub](https://github.com/aminul01-g/my-learning-hub) | Learning notes scattered across notebooks are hard to revisit. | Public, structured notes and implementations from Python and classical ML through deep learning and agents. |
+
+## Live demos
+
+- [IntelliReview](https://huggingface.co/spaces/aminul01-hg/IntelliReview) — AI-assisted code review platform
+- [KrishiBondhu](https://huggingface.co/spaces/aminul01-hg/KrishiBondhu) — Bengali farmer assistant
 
 More repositories: [github.com/aminul01-g?tab=repositories](https://github.com/aminul01-g?tab=repositories)
 
