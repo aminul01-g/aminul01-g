@@ -1,51 +1,57 @@
-<!---
-Profile README for aminul01-g. Keep the content factual and evidence-based:
-every project and technology listed here is backed by a public repository.
---->
+# Aminul Islam Bhuiyan
 
-# Md Aminul Islam Bhuiyan
+**Applied AI Engineer — Dhaka, Bangladesh**
 
-**AI/ML engineer in training — Computer Science & Engineering student, Bangladesh.**
+I build AI systems that survive contact with users: retrieval agents, computer-vision pipelines, and the FastAPI and React systems around them.
 
-I build practical systems with machine learning: retrieval-augmented LLM applications, computer-vision pipelines, and classical ML models. I care about the unglamorous parts too — clean data pipelines, honest evaluation, documentation, and code that someone else can run.
+My work is end-to-end by preference — API, interface, container, tests, and documentation — with the limitations written down next to the code, not hidden from it.
 
-[Portfolio](https://aminul01-g.github.io/) · [LinkedIn](https://www.linkedin.com/in/aminulai/) · [Hugging Face](https://huggingface.co/aminul01-hg) · [Live demos](#live-demos) · [Email](mailto:aminulamin0001@gmail.com)
+- Portfolio: https://aminul01-g.github.io
+- LinkedIn: https://linkedin.com/in/aminulai
+- Hugging Face: https://huggingface.co/aminul01-hg
+- Email: aminulamin0001@gmail.com
 
-## What I work with
+## What I build
 
-- **Languages:** Python, TypeScript, C++, Java, Bash
-- **ML / data:** PyTorch, scikit-learn, Hugging Face Transformers, OpenCV, pandas
-- **LLM systems:** LangGraph, LangChain, Groq, RAG, vector search (Pinecone), Streamlit
-- **Engineering:** FastAPI, React, Docker, Git, Linux, Jupyter
+- **LLM systems:** retrieval agents that route between documents, the web, and a direct answer, with a visible execution trace.
+- **Agent tooling:** capability registries and policy gates so model output cannot reach a tool unchecked.
+- **Applied ML:** explainable, hand-checkable scoring and evaluation-first classification work, with leakage checks.
+- **Computer vision:** detection and tracking pipelines that produce counts, overlays, and heatmaps.
+- **Backend and product:** FastAPI services, React interfaces, PostgreSQL, Redis, Docker, tests, and CI.
 
-## Selected work
+## Featured work
 
-| Project | The problem | How it was built |
+| Project | What it is | Evidence you can check |
 |---|---|---|
-| [sdp400-CareerLens_AI](https://github.com/aminul01-g/sdp400-CareerLens_AI) | Career advice is generic and skill gaps are hard to identify from a CV alone. | Profile/CV ingestion with explainable role matching (weighted skill coverage + TF-IDF similarity) and tiered skill-gap reports; FastAPI, PostgreSQL and Next.js. 849 pytest tests and 47 browser tests documented. |
-| [groq-langgraph-rag](https://github.com/aminul01-g/groq-langgraph-rag) | Answer questions over your own documents without ignoring fresh web information. | LangGraph router chooses between Pinecone retrieval and Tavily web search; Groq-backed generation, Streamlit UI, execution tracing, Docker Compose. |
-| [krishi-bondhu](https://github.com/aminul01-g/krishi-bondhu) | Farmers need crop, pest and disease guidance in Bengali. | Bengali assistant combining CrewAI agents with crop-disease vision, irrigation scheduling, price trends and yield prediction; FastAPI backend and React PWA. Built at BUBT Tech Fusion Fest 2025. |
-| [IntelliReview](https://github.com/aminul01-g/IntelliReview) | Code review feedback is inconsistent when it depends only on static rules. | Platform combining static analysis with LLM-based review across multi-file uploads and repository structures. |
-| [spector-showcase](https://github.com/aminul01-g/spector-showcase) | Agentic systems need to compose tools without letting unchecked model output reach them. | Capability-composition agent with structural plan validation, capability resolution and policy-gated execution; Python v0.2.0 with REST API, TUI and web UI. Sanitized public snapshot of the active private codebase. |
-| [people-flow-tracker-yolov8](https://github.com/aminul01-g/people-flow-tracker-yolov8) | Counting entries/exits and understanding movement from video is manual. | YOLOv8 + ByteTrack detection/tracking, line-crossing counts, and real-time motion heatmaps. |
-| [liver-cirrhosis-ml-classification](https://github.com/aminul01-g/liver-cirrhosis-ml-classification) | Comparing ML models on a small medical dataset invites optimistic, leaky results. | 13-model comparison with leak-free pipelines, repeated cross-validation, and a leakage sensitivity analysis. |
-| [my-learning-hub](https://github.com/aminul01-g/my-learning-hub) | Learning notes scattered across notebooks are hard to revisit. | Public, structured notes and implementations from Python and classical ML through deep learning and agents. |
+| [CareerLens AI](https://github.com/aminul01-g/sdp400-CareerLens_AI) | Explainable career matching with a visible skill-gap report. Team project (SDP400). | 250 skills, 100 roles, 1,234 weighted requirements; 60% weighted skill coverage + 40% TF-IDF similarity; 754 test functions. No trained model by design. Top-3 hit rate 1.000 on only 26 labelled profiles — a course-project evaluation, not a labour-market result. |
+| [IntelliReview](https://github.com/aminul01-g/IntelliReview) | Hybrid code review: deterministic analysis plus LLM agents. | FastAPI + React + JWT/API-key auth; 46 test functions; documented architecture, security model, and runbook. |
+| [KrishiBondhu](https://github.com/aminul01-g/krishi-bondhu) | Bengali farmer assistant with vision, retrieval, and deterministic domain models. Built at BUBT Tech Fusion Fest 2025. | Live Hugging Face demo; FastAPI + React PWA; CrewAI agents, OpenCV, Prophet, and a Random Forest yield model. A hackathon prototype — field accuracy has not been independently benchmarked. |
+| [LangGraph RAG](https://github.com/aminul01-g/groq-langgraph-rag) | A retrieval agent that decides when to search documents, the web, or neither. | LangGraph router with Pinecone retrieval (384-dim embeddings, 1,000-character chunks, 200-character overlap), Tavily web search, and a per-query trace. No retrieval or answer-quality benchmark has been published yet. |
+| [SPECTOR](https://github.com/aminul01-g/spector-showcase) | Policy-governed capability composition for agentic systems. | Public sanitised snapshot, v0.2.0; capability registry, structural plan validation, and a policy gate before tool execution; PostgreSQL/pgvector, Redis, REST API, TUI, and web UI. The active development repository is private. |
+| [People Flow Tracker](https://github.com/aminul01-g/people-flow-tracker-yolov8) | Counting people and visualising movement with YOLOv8 and ByteTrack. | Notebook pipeline; annotated video and decaying movement-intensity heatmap committed. Count accuracy has not been measured against ground truth. |
+| [Liver Cirrhosis Classification](https://github.com/aminul01-g/liver-cirrhosis-ml-classification) | Evaluation-first classification on a small clinical dataset. | 13 scikit-learn pipelines, repeated cross-validation, and a leakage sensitivity analysis on 100 patients. Near-perfect scores are a property of a small, unusually clean dataset, not a clinical claim. |
 
-## Live demos
+More, including lab and learning work, is on [my portfolio](https://aminul01-g.github.io/work/).
 
-- [IntelliReview](https://huggingface.co/spaces/aminul01-hg/IntelliReview) — AI-assisted code review platform
-- [KrishiBondhu](https://huggingface.co/spaces/aminul01-hg/KrishiBondhu) — Bengali farmer assistant
+## Skills — tiered by evidence
 
-More repositories: [github.com/aminul01-g?tab=repositories](https://github.com/aminul01-g?tab=repositories)
+**Used in completed projects**
+Python, FastAPI, React, TypeScript, Next.js, PostgreSQL, Redis, Docker; LangGraph, LangChain, Pinecone, Groq, Tavily, RAG, prompt design, tool routing; scikit-learn, pandas, NumPy, Hugging Face Transformers, PyTorch; OpenCV, YOLOv8, ByteTrack; pytest, Playwright, GitHub Actions, Git, SQL, Linux
+
+**Practical experience**
+Agent orchestration and policy gates; retrieval design: chunking, embeddings, vector search; cross-validation, leakage checks, error analysis, evaluation design; JWT and API-key authentication, rate limiting, audit logging; Alembic migrations, Docker Compose, CI
+
+**Currently exploring**
+RAG evaluation: retrieval recall, answer faithfulness, cost and latency; agent evaluation and policy coverage; transformer fine-tuning and training workflows; reinforcement learning concepts
+
+## Research interests
+
+Interests, not claimed specialisations: evaluating retrieval and agent systems honestly on small test sets; guardrails for tool-using agents; applied ML evaluation (leakage, repeated cross-validation, error analysis); computer vision for counting and movement in real video; making AI systems usable (APIs, interfaces, deployment, documentation).
+
+I am open to AI/ML engineering roles, applied research collaboration, and research-assistant / research-intern opportunities.
 
 ## Currently
 
-Building and documenting LLM applications with LangGraph and retrieval, while strengthening fundamentals in deep learning, evaluation, and MLOps. Public notes and coursework live in [my-learning-hub](https://github.com/aminul01-g/my-learning-hub).
-
-## Contact
-
-Open to AI/ML internships, research collaboration, and open-source work.
-
-- Email: [aminulamin0001@gmail.com](mailto:aminulamin0001@gmail.com)
-- LinkedIn: [in/aminulai](https://www.linkedin.com/in/aminulai/)
-- Portfolio: [aminul01-g.github.io](https://aminul01-g.github.io/)
+- BSc Engineering in Computer Science & Engineering, Bangladesh University of Business and Technology (BUBT), 2023–2027 (expected), AI major
+- Previously: Computer Data Analyst Operator, Intelligent Image Management Ltd (IIML), Jun 2024 – May 2025 — image-dataset preparation and validation, Python/NumPy/Pandas, SQL
+- Independent AI Developer, 2024–Present — self-directed public projects
