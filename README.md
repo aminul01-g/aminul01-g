@@ -9,6 +9,7 @@ My work is end-to-end by preference — API, interface, container, tests, and do
 - Portfolio: https://aminul01-g.github.io
 - LinkedIn: https://linkedin.com/in/aminulai
 - Hugging Face: https://huggingface.co/aminul01-hg
+- YouTube: https://www.youtube.com/@AminulDataScience
 - Email: aminulamin0001@gmail.com
 
 ## What I build
@@ -23,10 +24,10 @@ My work is end-to-end by preference — API, interface, container, tests, and do
 
 | Project | What it is | Evidence you can check |
 |---|---|---|
-| [CareerLens AI](https://github.com/aminul01-g/sdp400-CareerLens_AI) | Explainable career matching with a visible skill-gap report. Team project (SDP400). | 250 skills, 100 roles, 1,234 weighted requirements; 60% weighted skill coverage + 40% TF-IDF similarity; 780 test functions. No trained model by design. Top-3 hit rate 1.000 on only 26 labelled profiles — a course-project evaluation, not a labour-market result. |
+| [CareerLens AI](https://github.com/aminul01-g/sdp400-CareerLens_AI) | Explainable career matching with a visible skill-gap report. Team project (SDP400). | 250 skills, 100 roles, 1,234 weighted requirements; 60% weighted skill coverage + 40% TF-IDF similarity; 781 test functions. No trained model by design. Top-3 hit rate 1.000 on only 26 labelled profiles — a course-project evaluation, not a labour-market result. |
 | [IntelliReview](https://github.com/aminul01-g/IntelliReview) | Hybrid code review: deterministic analysis plus LLM agents. | FastAPI + React + JWT/API-key auth; 46 test functions; documented architecture, security model, and runbook. |
 | [KrishiBondhu](https://github.com/aminul01-g/krishi-bondhu) | Bengali farmer assistant with vision, retrieval, and deterministic domain models. Built at BUBT Tech Fusion Fest 2025. | Live Hugging Face demo; FastAPI + React PWA; CrewAI agents, OpenCV, Prophet, and a Random Forest yield model. A hackathon prototype — field accuracy has not been independently benchmarked. |
-| [LangGraph RAG](https://github.com/aminul01-g/groq-langgraph-rag) | A retrieval agent that decides when to search documents, the web, or neither. | LangGraph router with Pinecone retrieval (384-dim embeddings, 1,000-character chunks, 200-character overlap), Tavily web search, and a per-query trace. No real-system retrieval or answer-quality benchmark has been published yet. Dataset is now 55 questions (40 answerable / 15 unanswerable); only a mock self-test has been run. |
+| [LangGraph RAG](https://github.com/aminul01-g/groq-langgraph-rag) | A retrieval agent that decides when to search documents, the web, or neither. | LangGraph router with Pinecone retrieval (384-dim embeddings, 1,000-character chunks, 200-character overlap), Tavily web search, and a per-query trace. Retrieval core measured on BEIR SciFact (5,183 documents, 300 queries): dense nDCG@10 0.7215 (95% CI 0.679-0.765), hybrid Recall@100 0.9650. Grounded-generation evaluation is newer and less mature than the retrieval numbers. |
 | [SPECTOR](https://github.com/aminul01-g/spector-showcase) | Policy-governed capability composition for agentic systems. | Public sanitised snapshot, v0.2.0; capability registry, structural plan validation, and a policy gate before tool execution; PostgreSQL/pgvector, Redis, REST API, TUI, and web UI. The active development repository is private. |
 | [People Flow Tracker](https://github.com/aminul01-g/people-flow-tracker-yolov8) | Counting people and visualising movement with YOLOv8 and ByteTrack. | Notebook pipeline; annotated video and decaying movement-intensity heatmap committed. Count accuracy has not been measured against ground truth. |
 
